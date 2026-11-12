@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خلاصه جلسه سوم | فارماسیوتیکس ۲ (نظری)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f8fd; --panel:#ffffff; --panel-2:#eef4fc; --panel-3:#dfeafa;
+    --line:#c9daf0; --ink:#12263f; --ink-dim:#4a6280;
+    --blue:#1d5fbf; --blue-deep:#0f3c82; --blue-soft:#3f86e0;
+    --radius:12px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Vazirmatn',Tahoma,sans-serif; line-height:2;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px;}
+
+  header.top{
+    background:linear-gradient(135deg,var(--blue-deep),var(--blue));
+    color:#fff; padding:46px 20px 34px;
+  }
+  .kicker{font-size:14px;font-weight:600;margin-bottom:10px;color:#cfe2fb;}
+  h1{font-size:clamp(22px,4vw,32px);font-weight:800;margin:0 0 12px;line-height:1.5;}
+  .desc{color:#e4efff;font-size:15px;max-width:680px;margin:0;}
+
+  nav.toc{
+    position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);
+    backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px 20px;
+  }
+  .toc-inner{max-width:920px;margin:0 auto;display:flex;gap:8px;flex-wrap:wrap;}
+  .toc-inner a{
+    text-decoration:none;font-size:13px;font-weight:700;color:var(--blue-deep);
+    border:1px solid var(--line);background:var(--panel-2);padding:7px 14px;
+    border-radius:999px;transition:.15s;white-space:nowrap;
+  }
+  .toc-inner a:hover{background:var(--blue);color:#fff;border-color:var(--blue);}
+
+  main{padding-bottom:50px;}
+  section.chapter{padding:40px 0 10px;border-bottom:1px solid var(--line);}
+  section.chapter:last-child{border-bottom:none;}
+  .chapter-head{display:flex;align-items:center;gap:14px;margin-bottom:6px;}
+  .chapter-num{
+    font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;
+    background:var(--blue);color:#fff;
+  }
+  h2.chapter-title{font-size:clamp(19px,3vw,24px);font-weight:800;margin:0;color:var(--blue-deep);}
+  .chapter-sub{color:var(--ink-dim);font-size:14px;margin:6px 0 22px;}
+
+  h3.sec-title{
+    font-size:17px;font-weight:700;margin:30px 0 10px;color:var(--blue-deep);
+    display:flex;align-items:center;gap:10px;
+  }
+  h3.sec-title::before{
+    content:"";width:9px;height:9px;border-radius:2px;background:var(--blue);
+    transform:rotate(45deg);flex:0 0 auto;
+  }
+  p{margin:0 0 12px;font-size:15px;}
+  ul,ol{margin:0 0 14px;padding-inline-start:22px;font-size:15px;}
+  li{margin-bottom:6px;}
+  b,strong{color:var(--blue);font-weight:700;}
+  .en{direction:ltr;unicode-bidi:isolate;display:inline-block;font-weight:600;}
+
+  .keybox{
+    background:var(--panel);border:1px solid var(--line);
+    border-inline-start:4px solid var(--blue);border-radius:8px;
+    padding:14px 16px;margin:14px 0 20px;font-size:14.5px;
+  }
+  .keybox .klabel{font-size:12px;font-weight:800;color:var(--blue-deep);margin-bottom:6px;display:block;}
+  .keybox ul{margin-bottom:0;}
+
+  table.datatable{
+    width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:14px;
+    background:var(--panel);border-radius:8px;overflow:hidden;border:1px solid var(--line);
+  }
+  table.datatable caption{
+    text-align:right;font-size:13px;font-weight:700;color:var(--blue-deep);
+    padding:10px 12px 6px;caption-side:top;
+  }
+  table.datatable th,table.datatable td{
+    padding:9px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;
+  }
+  table.datatable th{background:var(--blue);color:#fff;font-weight:700;}
+  table.datatable tr:nth-child(even) td{background:var(--panel-2);}
+  table.datatable tr:last-child td{border-bottom:none;}
+  td.ltr{direction:ltr;text-align:left;}
+  th.ltr{direction:ltr;text-align:left;}
+
+  .flow{
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0 20px;padding:14px;
+    background:var(--panel-2);border:1px dashed var(--blue-soft);border-radius:8px;font-size:13.5px;
+  }
+  .flow-step{
+    background:var(--panel);border:1px solid var(--line);border-radius:7px;
+    padding:8px 12px;font-weight:600;min-width:110px;text-align:center;
+  }
+  .flow-step.hl{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .flow-arrow{color:var(--blue);font-size:17px;font-weight:800;}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0 20px;}
+  .col-card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
+  .col-card h4{margin:0 0 8px;font-size:14.5px;color:var(--blue-deep);font-weight:700;}
+  .col-card ul{margin-bottom:0;font-size:14px;}
+  @media (max-width:640px){.two-col{grid-template-columns:1fr;}}
+
+  .formula{
+    direction:ltr;text-align:center;background:var(--panel);border:1px solid var(--blue-soft);
+    border-radius:8px;padding:10px;margin:12px 0;font-weight:700;color:var(--blue-deep);font-size:14.5px;
+  }
+  .backtotop{
+    display:inline-block;margin-top:10px;font-size:12.5px;color:var(--ink-dim);
+    text-decoration:none;border-bottom:1px dashed var(--line);
+  }
+  footer{background:var(--blue-deep);color:#e4efff;text-align:center;padding:26px 20px 32px;font-size:13.5px;}
+  footer .by{font-weight:700;color:#fff;margin-bottom:6px;direction:ltr;}
+  footer .names{direction:ltr;line-height:2;}
+  @media print{
+    nav.toc{position:static;}
+    header.top,footer,.chapter-num,table.datatable th{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="kicker">خلاصه جمع‌بندی — فارماسیوتیکس ۲ (نظری) — جلسه ۳ — دکتر ابراهیمی</div>
+    <h1>اندازه و شکل ذرات، و محلولیت دارویی</h1>
+    <p class="desc">خلاصه‌ای جمع‌وجور از جزوه جلسه سوم برای مرور سریع پیش از امتحان: تأثیر اندازه ذرات، روش‌های تعیین اندازه، شکل ذرات و مبحث محلولیت.</p>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="toc-inner">
+    <a href="#size">اندازه ذرات</a>
+    <a href="#methods">روش‌های تعیین اندازه</a>
+    <a href="#shape">شکل ذرات</a>
+    <a href="#solub">محلولیت دارویی</a>
+    <a href="#terms">اصطلاحات توصیفی</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ===== SIZE ===== -->
+<section class="chapter" id="size">
+  <div class="chapter-head">
+    <span class="chapter-num">بخش ۱</span>
+    <h2 class="chapter-title">اندازه ذرات <span class="en">(Particle Size)</span></h2>
+  </div>
+  <p class="chapter-sub">اندازه ذرات یکی از مهم‌ترین ویژگی‌های پودرهای دارویی است و روی انحلال، سوسپانسیون و حتی حس دهانی فرآورده اثر می‌گذارد.</p>
+
+  <h3 class="sec-title">طبقه‌بندی اندازه ذرات</h3>
+  <div class="flow">
+    <div class="flow-step">Very Coarse<br>خیلی درشت</div><span class="flow-arrow">←</span>
+    <div class="flow-step">Coarse<br>درشت</div><span class="flow-arrow">←</span>
+    <div class="flow-step">Moderately Coarse<br>نسبتاً درشت</div><span class="flow-arrow">←</span>
+    <div class="flow-step">Fine<br>ریز</div><span class="flow-arrow">←</span>
+    <div class="flow-step">Very Fine<br>بسیار ریز</div>
+  </div>
+
+  <h3 class="sec-title">سرعت انحلال و توانایی سوسپانسیون</h3>
+  <div class="two-col">
+    <div class="col-card">
+      <h4>سرعت انحلال <span class="en">(Dissolution Rate)</span></h4>
+      <ul>
+        <li>مقدار ماده‌ای که در <b>مدت زمان مشخص</b> حل می‌شود.</li>
+        <li>با <b>محلولیت</b> و <b>میزان انحلال</b> متفاوت است.</li>
+        <li>ذره کوچک‌تر ← سطح تماس ↑ ← انحلال ↑ (مثال: قند ریز زودتر از قند درشت حل می‌شود).</li>
+      </ul>
+    </div>
+    <div class="col-card">
+      <h4>توانایی سوسپانسیون <span class="en">(Suspendability)</span></h4>
+      <ul>
+        <li>توانایی تشکیل سوسپانسیون؛ مواد با هم‌زدن «همگن‌مانند» می‌شوند و نباید از واژه «حل شدن» استفاده کرد (مثال: پودر دارو).</li>
+        <li>ذره درشت ← زودتر ته‌نشین و ناهمگن می‌شود.</li>
+        <li>ذره ریز ← دیرتر ته‌نشین می‌شود.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sec-title">عوامل متأثر از اندازه ذرات</h3>
+  <table class="datatable">
+    <tr><th>#</th><th>عامل</th><th>توضیح</th></tr>
+    <tr><td>۱</td><td>سرعت انحلال <span class="en">(Dissolution rate)</span></td><td>ذره ریزتر ← انحلال سریع‌تر</td></tr>
+    <tr><td>۲</td><td>ته‌نشینی در سوسپانسیون <span class="en">(Suspendability)</span></td><td>ذره درشت سریع ته‌نشین می‌شود</td></tr>
+    <tr><td>۳</td><td>توزیع یکنواخت <span class="en">(Uniform distribution)</span></td><td>تفاوت اندازه ذرات، یکنواختی توزیع را مختل می‌کند</td></tr>
+    <tr><td>۴</td><td>قابلیت نفوذ <span class="en">(Penetrability)</span></td><td>در فرآورده‌های استنشاقی: ورود به دستگاه تنفسی نیازمند یک اندازه نرمال است</td></tr>
+    <tr><td>۵</td><td>نداشتن حس زبری <span class="en">(Lack of grittiness)</span></td><td>ذرات ریزتر ← زبری کمتر</td></tr>
+  </table>
+</section>
+
+<!-- ===== METHODS ===== -->
+<section class="chapter" id="methods">
+  <div class="chapter-head">
+    <span class="chapter-num">بخش ۲</span>
+    <h2 class="chapter-title">روش‌های تعیین اندازه ذرات</h2>
+  </div>
+  <p class="chapter-sub"><span class="en">Methods to determine particle size</span></p>
+
+  <table class="datatable">
+    <tr><th>روش</th><th>نکته کلیدی</th></tr>
+    <tr><td><b>الک کردن</b> <span class="en">(Sieving)</span></td><td>جداسازی ذرات با الک‌هایی با روزنه مشخص</td></tr>
+    <tr><td><b class="en">Microscopy</b></td><td>مشاهده مستقیم ذرات با میکروسکوپ</td></tr>
+    <tr><td><b>روش سرعت رسوب‌گذاری</b> <span class="en">(Sedimentation rate)</span></td><td>بر پایه سرعت ته‌نشینی ذرات</td></tr>
+    <tr><td><b>پراش نور</b> <span class="en">(Light energy diffraction)</span></td><td>تابش نور ← الگوی پراش متفاوت ← تشخیص اندازه ذرات</td></tr>
+    <tr><td><b>شمارشگر کولتر</b> <span class="en">(Coulter counter)</span></td><td>ذره به اندازه حجمش جلوی عبور جریان را می‌گیرد؛ هر چه ذره بزرگ‌تر، میزان عبور جریان کمتر</td></tr>
+  </table>
+
+  <div class="keybox">
+    <span class="klabel">نکته امتحانی</span>
+    <ul><li>در <b>کولتر</b>: ذره بزرگ‌تر ← عبور جریان <b>کمتر</b>. در <b>پراش نور</b>: اندازه ذره از روی <b>الگوی پراش</b> تشخیص داده می‌شود.</li></ul>
+  </div>
+</section>
+
+<!-- ===== SHAPE ===== -->
+<section class="chapter" id="shape">
+  <div class="chapter-head">
+    <span class="chapter-num">بخش ۳</span>
+    <h2 class="chapter-title">شکل ذرات، کمپرس‌پذیری و جریان <span class="en">(Particle Shape)</span></h2>
+  </div>
+  <p class="chapter-sub">شکل ذرات روی خواص جریان و کمپرس‌پذیری پودر اثر دارد و با میکروسکوپ بررسی می‌شود.</p>
+
+  <table class="datatable">
+    <tr><th>روش</th><th>کاربرد</th></tr>
+    <tr><td><b class="en">Light microscope</b></td><td>پودرهای عادی</td></tr>
+    <tr><td><b class="en">Scanning electron microscope (SEM)</b></td><td>پودر خشک‌شده با اسپری و پودر میکرونیزه‌شده</td></tr>
+  </table>
+</section>
+
+<!-- ===== SOLUBILITY ===== -->
+<section class="chapter" id="solub">
+  <div class="chapter-head">
+    <span class="chapter-num">بخش ۴</span>
+    <h2 class="chapter-title">ویژگی‌های ذاتی ذرات: محلولیت دارویی</h2>
+  </div>
+  <p class="chapter-sub"><span class="en">Solubility studies</span> — حدود <b>۷۰٪</b> داروها محلولیت کمی دارند.</p>
+
+  <div class="keybox">
+    <span class="klabel">آمار مهم</span>
+    <ul>
+      <li><b>۴۰٪</b> کاندیداهای دارویی به‌دلیل <b>حلالیت آبی ضعیف</b> کنار گذاشته شده‌اند.</li>
+      <li><b>۳۵ تا ۴۰٪</b> ترکیبات در دست توسعه، حلالیتی کمتر از <b>۵ mg/mL</b> دارند.</li>
+    </ul>
+  </div>
+
+  <h3 class="sec-title">نکات کلیدی</h3>
+  <ul>
+    <li>فرمولاسیون اولیه برای به‌دست آوردن داده‌های <b>سمیت</b> و <b>فراهمی زیستی</b> در مدل‌های حیوانی استفاده می‌شود؛ به‌صورت <b>گاواژ خوراکی</b> و <b>تزریق وریدی</b> ← حلالیت بالاتر از <b>۱ mg/mL</b>.</li>
+    <li>در داروهای کم‌محلول، هدف <b>افزایش محلولیت</b> است.</li>
+    <li>محلولیت تعیین می‌کند چه مقدار دارو <b>حل می‌شود</b> و چه مقدار برای <b>جذب در دسترس</b> است.</li>
+    <li>گاهی <b>کاهش حلالیت</b> عمدی است، برای: افزایش پایداری شیمیایی، پوشاندن طعم دارو (کنترل مزه) و تولید محصولات <b>رهش پایدار</b>.</li>
+  </ul>
+
+  <h3 class="sec-title">حلالیت و محلولیت</h3>
+  <div class="two-col">
+    <div class="col-card">
+      <h4><span class="en">Solvency</span> — حلالیت</h4>
+      <ul><li>توانایی حلال در حل کردن ماده.</li></ul>
+    </div>
+    <div class="col-card">
+      <h4><span class="en">Solubility</span> — محلولیت</h4>
+      <ul><li>چند گرم ماده در ۱ میلی‌لیتر حل می‌شود.</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TERMS ===== -->
+<section class="chapter" id="terms">
+  <div class="chapter-head">
+    <span class="chapter-num">بخش ۵</span>
+    <h2 class="chapter-title">اصطلاحات توصیفی حلالیت</h2>
+  </div>
+  <p class="chapter-sub">واحد <span class="en">Part</span> یک نسبت است، نه واحد مشخص.</p>
+
+  <div class="two-col">
+    <div class="col-card">
+      <h4>جامد در مایع</h4>
+      <ul><li>گرم ماده حل‌شونده در تعداد مشخصی میلی‌لیتر حلال.</li></ul>
+    </div>
+    <div class="col-card">
+      <h4>مایع در مایع</h4>
+      <ul><li>بر اساس جدول زیر.</li></ul>
+    </div>
+  </div>
+
+  <table class="datatable">
+    <caption>تعداد Part حلال لازم برای حل کردن ۱ Part حل‌شونده</caption>
+    <tr><th class="ltr">Descriptive term</th><th class="ltr">Parts of solvent for 1 part of solute</th></tr>
+    <tr><td class="ltr"><b>Very soluble</b></td><td class="ltr">&lt; 1</td></tr>
+    <tr><td class="ltr"><b>Freely soluble</b></td><td class="ltr">1 – 10</td></tr>
+    <tr><td class="ltr"><b>Soluble</b></td><td class="ltr">10 – 30</td></tr>
+    <tr><td class="ltr"><b>Sparingly soluble</b></td><td class="ltr">30 – 100</td></tr>
+    <tr><td class="ltr"><b>Slightly soluble</b></td><td class="ltr">100 – 1000</td></tr>
+    <tr><td class="ltr"><b>Very slightly soluble</b></td><td class="ltr">1000 – 10,000</td></tr>
+    <tr><td class="ltr"><b>Practically insoluble</b></td><td class="ltr">≥ 10,000</td></tr>
+  </table>
+
+  <div class="keybox">
+    <span class="klabel">یادآوری</span>
+    <ul>
+      <li>محلولیت: <b>تعادل فاز محلول با فاز جامد</b> در دما و فشار مشخص حاصل می‌شود.</li>
+      <li>هر چه عدد Part کمتر باشد، ماده <b>محلول‌تر</b> است.</li>
+    </ul>
+  </div>
+  <a class="backtotop" href="#size">↑ بازگشت به ابتدای صفحه</a>
+</section>
+
+</main>
+
+<footer>
+  <div class="by">By:</div>
+  <div class="names">Taha Ahadpour, Amirmasoud Vatanpour, A.H. Ebrahimnaz &amp; Benyamin Valaei</div>
+</footer>
+
+</body>
+</html>

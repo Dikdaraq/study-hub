@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خلاصه جلسه ۴ | فارماسیوتیکس نظری</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2a5b;--blue:#1456b8;--blue2:#2f7de1;--sky:#e8f1fd;--sky2:#d3e4fa;--line:#9db9e0;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--navy);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:2}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:44px 20px 34px}
+header .wrap{padding:0}
+.kicker{font-size:14px;font-weight:700;color:#cfe2ff}
+h1{font-size:clamp(22px,4vw,32px);font-weight:800;margin:6px 0 10px;line-height:1.6}
+header p{margin:0;font-size:15px;color:#e6f0ff;max-width:640px}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid var(--blue);padding:10px 20px}
+nav .in{max-width:900px;margin:0 auto;display:flex;gap:8px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:13px;font-weight:700;color:var(--blue);border:1.5px solid var(--blue);padding:4px 13px;border-radius:999px;white-space:nowrap}
+nav a:hover{background:var(--blue);color:#fff}
+main{padding-bottom:40px}
+section{padding:30px 0 6px}
+h2{font-size:clamp(18px,3vw,22px);font-weight:800;margin:0 0 12px;color:var(--navy);display:flex;align-items:center;gap:10px;padding-bottom:6px;border-bottom:3px solid var(--blue)}
+h2 .n{background:var(--blue);color:#fff;font-size:13px;min-width:30px;height:30px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center}
+h3{font-size:16px;font-weight:700;margin:20px 0 6px;color:var(--blue)}
+p{margin:0 0 10px;font-size:15px}
+ul,ol{margin:0 0 12px;padding-inline-start:22px;font-size:15px}
+li{margin-bottom:4px}
+b{color:var(--blue);font-weight:800}
+.en{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.box{background:var(--sky);border:1.5px solid var(--line);border-inline-start:6px solid var(--blue);border-radius:8px;padding:12px 16px;margin:12px 0 16px;font-size:14.5px}
+.box .lb{display:block;font-weight:800;color:var(--navy);margin-bottom:2px}
+.box ul,.box p{margin-bottom:0}
+.eq{direction:ltr;text-align:center;background:#fff;border:2px solid var(--blue);border-radius:8px;padding:6px 10px;margin:8px 0;font-size:16px;font-family:'Times New Roman',serif;font-weight:700}
+.sym{font-size:13px;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:14px;border:2px solid var(--navy)}
+caption{text-align:right;font-weight:800;color:var(--navy);padding:0 0 4px}
+th,td{padding:7px 11px;border:1px solid var(--line);text-align:right;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:700}
+tbody tr:nth-child(even){background:var(--sky)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 16px;padding:12px;background:var(--sky);border:1.5px dashed var(--blue);border-radius:8px;font-size:13.5px}
+.step{background:#fff;border:1.5px solid var(--blue);border-radius:7px;padding:3px 11px;font-weight:700}
+.arr{color:var(--blue);font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 16px}
+.card{border:1.5px solid var(--blue);border-radius:8px;padding:10px 14px;background:#fff}
+.card h4{margin:0 0 4px;font-size:15px;color:var(--navy);font-weight:800}
+.card ul{margin:0;font-size:14px}
+.warn{border-inline-start-color:var(--navy);background:var(--sky2)}
+footer{background:var(--navy);color:#fff;text-align:center;padding:26px 20px;font-size:14px}
+footer .by{font-weight:800;direction:ltr;margin-top:6px;font-size:14px;line-height:1.9}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+@media print{nav{display:none}header,footer,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}.box,tbody tr:nth-child(even){-webkit-print-color-adjust:exact;print-color-adjust:exact}section{break-inside:avoid-page}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="kicker">فارماسیوتیکس نظری | دکتر ابراهیمی</div>
+  <h1>جلسه ۴: انحلال‌پذیری (Solubility) و روش‌های افزایش آن</h1>
+  <p>مرور جمع‌وجور پیش از آزمون: تعاریف، ترمودینامیک انحلال، اثر دما، روش اندازه‌گیری، pKa و راهکارهای افزایش انحلال‌پذیری.</p>
+</div></header>
+
+<nav><div class="in">
+  <a href="#s1">تعاریف</a><a href="#s2">ترمودینامیک</a><a href="#s3">اثر دما</a><a href="#s4">اندازه‌گیری</a><a href="#s5">pKa</a><a href="#s6">افزایش انحلال</a><a href="#s7">میسل</a><a href="#s8">جمع‌بندی</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="s1">
+  <h2><span class="n">۱</span>تعاریف پایه</h2>
+  <div class="two">
+    <div class="card"><h4>انحلال‌پذیری تعادلی <span class="en">(Equilibrium)</span></h4><ul><li>حداکثر مقدار حل‌شونده در دما و فشار مشخص (محلول اشباع)</li></ul></div>
+    <div class="card"><h4>انحلال‌پذیری ذاتی <span class="en">(Intrinsic, S₀)</span></h4><ul><li>انحلال‌پذیری تعادلی <b>فرم غیریونیزه</b> داروی دارای گروه یونیزان</li><li>در روابط ترمودینامیک، «ذاتی» ذکر نمی‌شود</li></ul></div>
+  </div>
+  <div class="box warn"><span class="lb">نکته</span>گاهی حل‌شونده در آب واکنش‌هایی (مثلاً هیدرولیز) می‌دهد که فعالیت دارو را از بین می‌برد.</div>
+</section>
+
+<section id="s2">
+  <h2><span class="n">۲</span>روابط ترمودینامیکی</h2>
+  <h3>آنتالپی انحلال</h3>
+  <div class="eq">ΔH<sub>sol</sub> = ΔH<sub>f</sub> + ΔH<sub>mix</sub></div>
+  <p class="sym"><b>ΔH<sub>f</sub></b>: انرژی لازم برای شکستن پیوند بین ذرات جامد (ذوب) &nbsp;|&nbsp; <b>ΔH<sub>mix</sub></b>: آنتالپی ناشی از برهمکنش حلال–حل‌شونده</p>
+  <h3>ثابت انحلال</h3>
+  <div class="eq">K<sub>sol</sub> = a<sub>aq</sub> / a<sub>s</sub> = S₀ = x₂</div>
+  <p class="sym"><b>a<sub>aq</sub></b>: اکتیویته دارو در محلول &nbsp;|&nbsp; <b>a<sub>s</sub></b>: اکتیویته در فاز جامد &nbsp;|&nbsp; <b>x₂</b>: کسر مولی اشباع دارو = n<sub>i</sub> / Σn<sub>i</sub></p>
+  <h3>انرژی آزاد گیبس</h3>
+  <div class="eq">ΔG<sub>sol</sub> = ΔH<sub>sol</sub> − TΔS<sub>sol</sub></div>
+  <p>انحلال خودبه‌خود فقط وقتی رخ می‌دهد که <b>ΔG منفی</b> باشد.</p>
+  <h3>معادله وانت‌هوف</h3>
+  <div class="eq">d ln x₂ / dT = ΔH<sub>f</sub> / RT²</div>
+  <div class="eq">ln x₂ = −ΔH₂/RT + ΔH<sub>f</sub>/RT<sub>m</sub></div>
+  <p class="sym"><b>T<sub>m</sub></b>: دمای ذوب &nbsp;|&nbsp; <b>R</b>: ثابت گازها &nbsp;|&nbsp; <b>T</b>: دما &nbsp;|&nbsp; ΔH₂ و ΔH<sub>f</sub> مقادیر ثابت‌اند</p>
+</section>
+
+<section id="s3">
+  <h2><span class="n">۳</span>اثر دما بر انحلال‌پذیری</h2>
+  <p>انحلال‌پذیری هر دارو به دما وابسته است (نمودار ln x₂ نسبت به 1/T خطی است). این مورد در <b>نگهداری دارو</b> کاربرد دارد.</p>
+  <table>
+    <caption>رابطه علامت ΔH<sub>sol</sub> و دما</caption>
+    <thead><tr><th>نوع انحلال</th><th>ΔH<sub>sol</sub></th><th>با افزایش دما</th></tr></thead>
+    <tbody>
+      <tr><td><b>گرماگیر</b> (Endothermic)</td><td>مثبت</td><td>انحلال‌پذیری ↑</td></tr>
+      <tr><td><b>گرماده</b> (Exothermic)</td><td>منفی</td><td>انحلال‌پذیری ↓</td></tr>
+    </tbody>
+  </table>
+  <div class="box"><span class="lb">یادآوری</span>محیط انحلال لزوماً آب نیست؛ در جذب دارو، دارو وارد محیط‌هایی با pH متفاوت می‌شود.</div>
+</section>
+
+<section id="s4">
+  <h2><span class="n">۴</span>اندازه‌گیری انحلال‌پذیری تعادلی</h2>
+  <h3>دماهای اندازه‌گیری</h3>
+  <table>
+    <thead><tr><th>دما</th><th>دلیل / کاربرد</th></tr></thead>
+    <tbody>
+      <tr><td><b>۴ °C</b></td><td>سرعت هیدرولیز کمتر می‌شود؛ چگالی آب بیشینه است و بیشترین چالش را برای انحلال ایجاد می‌کند</td></tr>
+      <tr><td><b>۲۵ °C</b></td><td>دمای اتاق (مرجع)</td></tr>
+      <tr><td><b>۳۷ °C</b></td><td>شاخص مطالعات <span class="en">in vivo</span></td></tr>
+    </tbody>
+  </table>
+  <h3>مراحل روش</h3>
+  <div class="flow">
+    <span class="step">دارو + حلال در ظرف دربسته</span><span class="arr">←</span>
+    <span class="step">همزدن (شیکر)</span><span class="arr">←</span>
+    <span class="step">نمونه‌برداری از دوغاب (Slurry) در زمان‌های مختلف</span><span class="arr">←</span>
+    <span class="step">سانتریفیوژ (شفاف‌سازی)</span><span class="arr">←</span>
+    <span class="step">آنالیز: <span class="en">UV / HPLC / GC</span></span>
+  </div>
+  <h3>محیط‌های زیستی مرتبط</h3>
+  <p>اگر هدف پیش‌فرموله، درک انحلال‌پذیری در بدن است، باید در محیط‌های زیستی مرتبط سنجیده شود:</p>
+  <ul>
+    <li><b>SGF</b>: مایع معده شبیه‌سازی‌شده</li>
+    <li><b>FaSSIF</b>: مایع روده در حالت ناشتا</li>
+    <li><b>FeSSIF</b>: مایع روده در حالت سیر (پس از غذا)</li>
+  </ul>
+</section>
+
+<section id="s5">
+  <h2><span class="n">۵</span>pKa و معادله هندرسون–هاسل‌باخ</h2>
+  <ul>
+    <li><b>pKa</b>: ثابت تفکیک دارو</li>
+    <li>فرم <b>غیریونیزه</b> محلول در چربی است و از غشا عبور می‌کند</li>
+    <li>درجه یونیزاسیون به <b>pH</b> بستگی دارد</li>
+    <li>روش‌های تعیین pKa: <b>UV</b> و <b>تیتراسیون پتانسیومتری</b></li>
+  </ul>
+  <div class="eq">اسید: pH = pKa + log([A⁻]/[HA]) &nbsp;&nbsp;|&nbsp;&nbsp; باز: pH = pKa + log([B]/[BH⁺])</div>
+</section>
+
+<section id="s6">
+  <h2><span class="n">۶</span>روش‌های عمومی افزایش انحلال‌پذیری</h2>
+  <table>
+    <thead><tr><th>روش</th><th>توضیح</th></tr></thead>
+    <tbody>
+      <tr><td><b>افزودن هم‌حلال (Cosolvent)</b></td><td>حلال اصلی آب است؛ هم‌حلال‌ها (اتانول، گلیسیرین، پروپیلن گلیکول، PEG) قطبیت کمتری از آب دارند و <b>قطبیت حلال را کاهش می‌دهند</b></td></tr>
+      <tr><td><b>تغییر pH</b></td><td>برای داروهای یونیزان؛ ماده حل‌شده در معادله خود (هندرسون–هاسل‌باخ) به تعادل می‌رسد</td></tr>
+      <tr><td><b>کاهش اندازه ذره</b></td><td>کاهش اندازه ← افزایش سطح تماس ← <b>سرعت انحلال ↑</b>؛ در مقیاس نانو، انحلال‌پذیری ظاهری نیز بالا می‌رود</td></tr>
+      <tr><td><b>تشکیل کمپلکس</b></td><td>مثال: ید + یدید ← <span class="en">I₂ + I⁻ ⇌ I₃⁻</span> (ضدعفونی‌کننده؛ بتادین)</td></tr>
+      <tr><td><b>انحلال افزایی (Solubilization)</b></td><td>استفاده از سورفکتانت و تشکیل میسل (بخش بعد)</td></tr>
+    </tbody>
+  </table>
+  <div class="box warn"><span class="lb">دقت (ابهام جزوه)</span>جزوه در بخش اندازه ذره، «سرعت» و «مقدار» انحلال را در دو مقیاس ماکرو و نانو جابه‌جا نوشته است. قاعده درست: کوچک‌تر شدن ذره، <b>سرعت</b> انحلال را زیاد می‌کند (معادله نویس–ویتنی)؛ تأثیر روی <b>مقدار</b> انحلال (انحلال‌پذیری اشباع) فقط در مقیاس نانو مهم است. بهتر است با استاد تطبیق دهید.</div>
+</section>
+
+<section id="s7">
+  <h2><span class="n">۷</span>انحلال افزایی و میسل</h2>
+  <p>عبور خودبه‌خودی مولکول‌های حل‌شونده (نامحلول در آب) به درون محلولی که در آن یک شوینده/صابون، سامانه پایدار ترمودینامیکی تشکیل داده است.</p>
+  <div class="flow">
+    <span class="step">غلظت سورفکتانت پایین‌تر از CMC</span><span class="arr">←</span>
+    <span class="step">رسیدن به <b>CMC</b> (غلظت بحرانی میسل)</span><span class="arr">←</span>
+    <span class="step">تشکیل میسل</span><span class="arr">←</span>
+    <span class="step">دارو در هسته آبگریز میسل</span><span class="arr">←</span>
+    <span class="step">افزایش انحلال ظاهری</span>
+  </div>
+  <ul>
+    <li>این پدیده فقط <b>بالاتر از CMC</b> رخ می‌دهد.</li>
+    <li>در نمودار کشش سطحی–log غلظت، تا CMC کشش سطحی کاهش می‌یابد و پس از آن تقریباً ثابت می‌ماند (نقطه شکست = CMC).</li>
+  </ul>
+</section>
+
+<section id="s8">
+  <h2><span class="n">۸</span>نکات طلایی قبل از امتحان</h2>
+  <div class="box">
+    <ul>
+      <li>S₀ = انحلال‌پذیری فرم غیریونیزه = K<sub>sol</sub> = x₂</li>
+      <li>انحلال خودبه‌خود ⇐ ΔG &lt; 0؛ ΔH<sub>sol</sub> = ΔH<sub>f</sub> + ΔH<sub>mix</sub></li>
+      <li>گرماگیر: دما ↑ ⇒ انحلال ↑ | گرماده: دما ↑ ⇒ انحلال ↓</li>
+      <li>دماها: ۴ (هیدرولیز کم)، ۲۵، ۳۷ (in vivo)؛ آنالیز با UV / HPLC / GC</li>
+      <li>محیط‌های زیستی: SGF، FaSSIF، FeSSIF</li>
+      <li>هم‌حلال‌ها قطبیت را کم می‌کنند؛ میسل فقط بالاتر از CMC؛ کمپلکس ید ← بتادین</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div>خلاصه جلسه ۴ فارماسیوتیکس نظری — دکتر ابراهیمی</div>
+  <div class="by">By:<br>Taha Ahadpour, Amirmasoud Vatanpour, A.H. Ebrahimnaz &amp; Benyamin Valaei</div>
+</footer>
+
+</body>
+</html>
