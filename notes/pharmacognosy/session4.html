@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خلاصه فارماکوگنوزی ۱ | لیپیدها (۲): روغن‌ها، واکس‌ها و داروهای لیپیدی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f6f0df;
+    --cream-2:#efe6cf;
+    --cream-3:#e6dbbe;
+    --paper:#fbf7ea;
+    --green-900:#10281c;
+    --green-800:#17382a;
+    --green-700:#21503b;
+    --green-600:#2f6b4f;
+    --line:#cfc29c;
+    --ink:#1b2a21;
+    --ink-soft:#44564a;
+    --gold:#9a7424;
+    --radius:10px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;
+    line-height:2;
+    font-size:15px;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- Header ---------- */
+  header.top{
+    background:var(--green-900);
+    color:var(--cream);
+    padding:48px 0 36px;
+    border-bottom:6px solid var(--green-600);
+  }
+  .kicker{color:#d9c98f;font-size:14px;font-weight:600;margin-bottom:8px;}
+  h1{font-size:clamp(22px,4.2vw,34px);font-weight:800;margin:0 0 12px;line-height:1.6;}
+  .desc{color:#e4dcc0;font-size:14.5px;max-width:700px;margin:0;}
+
+  /* ---------- TOC ---------- */
+  nav.toc{
+    position:sticky;top:0;z-index:30;
+    background:var(--green-800);
+    border-bottom:1px solid var(--green-600);
+    padding:10px 0;
+  }
+  .toc-inner{display:flex;gap:8px;flex-wrap:wrap;}
+  .toc-inner a{
+    text-decoration:none;color:var(--cream);font-size:13px;font-weight:600;
+    padding:5px 14px;border:1px solid #4e7a63;border-radius:999px;white-space:nowrap;
+  }
+  .toc-inner a:hover,.toc-inner a:focus-visible{background:var(--cream);color:var(--green-900);outline:none;}
+
+  main{padding-bottom:40px;}
+  section.part{padding:40px 0 14px;}
+  section.part + section.part{border-top:1px solid var(--line);}
+
+  .part-head{display:flex;align-items:center;gap:12px;margin-bottom:6px;flex-wrap:wrap;}
+  .part-tag{
+    background:var(--green-800);color:var(--cream);font-weight:700;font-size:13px;
+    padding:3px 14px;border-radius:999px;
+  }
+  h2{font-size:clamp(19px,3vw,25px);font-weight:800;margin:0;color:var(--green-900);}
+  .part-sub{color:var(--ink-soft);font-size:14px;margin:4px 0 22px;}
+
+  h3{font-size:17px;font-weight:800;margin:28px 0 10px;color:var(--green-800);}
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-inline-start:22px;}
+  li{margin-bottom:4px;}
+  b,strong{color:var(--green-700);font-weight:700;}
+  .en{direction:ltr;unicode-bidi:isolate;font-family:'Vazirmatn',Georgia,serif;}
+  .lat{direction:ltr;unicode-bidi:isolate;font-style:italic;font-family:Georgia,'Times New Roman',serif;color:var(--ink-soft);}
+
+  /* ---------- Boxes ---------- */
+  .keybox{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-inline-start:6px solid var(--green-700);
+    border-radius:8px;
+    padding:14px 18px;margin:14px 0 20px;font-size:14.5px;
+  }
+  .keybox .klabel{display:block;font-weight:800;color:var(--green-900);margin-bottom:4px;}
+  .keybox ul{margin-bottom:0;}
+  .keybox.warn{border-inline-start-color:var(--gold);}
+  .keybox.warn .klabel{color:#6e5214;}
+
+  /* ---------- Tables ---------- */
+  .tablewrap{overflow-x:auto;margin:12px 0 22px;border:1px solid var(--green-800);border-radius:8px;}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--paper);min-width:640px;}
+  caption{caption-side:top;text-align:right;font-weight:700;padding:10px 12px;background:var(--cream-2);color:var(--green-900);}
+  th{background:var(--green-800);color:var(--cream);font-weight:700;padding:9px 12px;text-align:right;}
+  td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:right;}
+  tr:last-child td{border-bottom:none;}
+  tbody tr:nth-child(even) td{background:#f4eed9;}
+
+  /* ---------- Oil cards ---------- */
+  .oil-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0 22px;}
+  .oil{
+    background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .oil-head{background:var(--green-800);color:var(--cream);padding:10px 16px;}
+  .oil-head h4{margin:0;font-size:16px;font-weight:800;line-height:1.7;}
+  .oil-head .lat{color:#d9cfa4;font-size:13px;}
+  .oil-body{padding:12px 16px 14px;font-size:14px;flex:1;}
+  .oil-body ul{margin:0;}
+  .oil-body li{margin-bottom:3px;}
+  .oil.exception{border-color:var(--gold);border-width:2px;}
+  .oil.exception .oil-head{background:var(--green-900);border-bottom:4px solid var(--gold);}
+  .flag{
+    display:inline-block;background:var(--gold);color:#fff;font-size:11.5px;font-weight:700;
+    padding:0 10px;border-radius:999px;margin-inline-start:8px;vertical-align:middle;
+  }
+  .prods{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;}
+  .chip{
+    display:inline-block;direction:ltr;unicode-bidi:isolate;
+    background:var(--cream-3);color:var(--green-900);border:1px solid var(--line);
+    border-radius:6px;padding:0 9px;margin:2px 0 2px 4px;font-weight:600;font-size:12.5px;line-height:1.9;
+  }
+  @media (max-width:700px){.oil-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Flow ---------- */
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 18px;padding:14px;background:var(--paper);border:1px dashed var(--green-600);border-radius:8px;}
+  .flow-step{background:var(--green-800);color:var(--cream);border-radius:7px;padding:6px 12px;font-weight:600;font-size:13.5px;}
+  .flow-arrow{color:var(--green-700);font-weight:800;font-size:17px;}
+
+  /* ---------- Exam points ---------- */
+  .exam{
+    background:var(--green-900);color:var(--cream);
+    border-radius:12px;padding:20px 24px;margin:18px 0 10px;
+  }
+  .exam h3{color:#e6d89c;margin-top:0;}
+  .exam ul{margin:0;}
+  .exam li{margin-bottom:6px;font-size:14.5px;}
+  .exam b{color:#f0e2a6;}
+
+  .backtotop{display:inline-block;margin-top:8px;font-size:12.5px;color:var(--green-700);text-decoration:none;border-bottom:1px dashed var(--green-600);}
+
+  footer{background:var(--green-900);color:var(--cream);margin-top:30px;padding:26px 20px 30px;text-align:center;}
+  footer .note{font-size:13px;color:#d9cfa4;margin-bottom:10px;}
+  footer .by{direction:ltr;unicode-bidi:isolate;font-weight:700;font-size:15px;letter-spacing:.3px;}
+
+  @media print{
+    nav.toc{position:static;}
+    body{font-size:13px;}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .oil,.keybox,.exam{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="kicker">فارماکوگنوزی ۱ — جلسه ۴ (Lipids 2)</div>
+    <h1>روغن‌های گیاهی، واکس‌ها و داروهای با منشأ لیپیدی</h1>
+    <p class="desc">خلاصه جمع‌وجور برای مرور قبل از امتحان: مشخصات هر روغن (منشأ گیاهی، اسیدهای چرب شاخص، کاربرد، فراورده)، واکس‌ها و داروهای مشتق از لیپیدها.</p>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap toc-inner">
+    <a href="#oils">روغن‌ها</a>
+    <a href="#compare">جدول مقایسه</a>
+    <a href="#waxes">واکس‌ها</a>
+    <a href="#drugs">داروهای لیپیدی</a>
+    <a href="#exam">نکات امتحانی</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= OILS ================= -->
+<section class="part" id="oils">
+  <div class="part-head"><span class="part-tag">بخش ۱</span><h2>روغن‌های گیاهی</h2></div>
+  <p class="part-sub">بیشتر روغن‌ها از <b>دانه</b> گیاه به دست می‌آیند و تری‌اسیل‌گلیسرول‌اند. چند روغن «استثنا» هستند و معمولاً سؤال امتحانی از همین‌ها طرح می‌شود (با کادر طلایی مشخص شده‌اند).</p>
+
+  <div class="oil-grid">
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن سویا <span class="en">(Soya oil)</span></h4><div class="lat">Glycine max</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>اسیدهای چرب: <b>اولئیک</b> (۱۹–۳۰٪) و <b>لینولئیک</b> (۴۴–۶۲٪)</li>
+          <li>دارای ترکیبات <b>استروئیدی</b> (فیتواسترول‌ها)</li>
+          <li>کاربرد: <b>مکمل تغذیه‌ای</b> (امولسیون‌های لیپیدی وریدی) و درمان اختلالات پوستی</li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Balneum</span></div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن کنجد <span class="en">(Sesame / Teel oil)</span></h4><div class="lat">Sesamum indicum</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>آزمون شناسایی: <b>بودوئن (Baudouin)</b></li>
+          <li>یکی از <b>پایدارترین روغن‌ها</b>؛ دلیل: ترکیبات فنولی کنجد (سزامول/سزامین)</li>
+          <li>چون ارزان است، می‌تواند در <b>تقلب</b> روغن‌های دیگر به کار رود</li>
+          <li>کاربرد: مرطوب‌کننده بینی و دهان</li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Rhinaris</span><span class="chip">Noseeze</span></div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن ذرت <span class="en">(Corn oil)</span></h4><div class="lat">Zea mays</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>لینولئیک (۳۴–۶۲٪)، اولئیک (۱۹–۵۰٪)، پالمیتیک (۸–۱۹٪)، استئاریک (۰–۴٪)</li>
+          <li>دارای ترکیبات <b>استروئیدی</b></li>
+          <li><b>خوراکی</b> و غنی از اسیدهای چرب <b>غیراشباع</b></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="oil exception">
+      <div class="oil-head"><h4>روغن زیتون <span class="en">(Olive oil)</span><span class="flag">استثنا</span></h4><div class="lat">Olea europaea</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>استثنا: روغن از <b>میوه</b> گرفته می‌شود، نه دانه</li>
+          <li>غالب: <b>اولئیک</b> (نوع a: ۷۸–۸۶٪؛ حدود BP: ۵۶–۸۵٪)؛ لینولئیک ۰–۷٪ (BP: ۳.۵–۲۰٪)</li>
+          <li>اگر کیفیت میوه بد باشد، <b>ارزش اسیدی</b> روغن بالا می‌رود</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="oil exception">
+      <div class="oil-head"><h4>روغن کرچک <span class="en">(Castor oil)</span><span class="flag">استثنا</span></h4><div class="lat">Ricinus communis</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>برخلاف سایر روغن‌ها که ملین‌اند، <b>مسهل قوی</b> است</li>
+          <li>اسید چرب غیرمعمول: <b>ریسینولئیک</b> (۸۰–۹۰٪) که هیدروکسیل‌دار است (اولئیک ۴–۹٪، لینولئیک ۲–۷٪)</li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">شربت لاگزاریسین</span><span class="chip">Laxopol</span><span class="chip">Gelax 1000</span></div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن نارگیل <span class="en">(Coconut oil)</span></h4><div class="lat">Cocos nucifera</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>غالب: <b>لوریک</b> (۴۳–۵۳٪) و میریستیک (۱۵–۲۱٪)؛ همچنین پالمیتیک، کاپریلیک، کاپریک، اولئیک و استئاریک</li>
+          <li>هم اسید چرب <b>اشباع</b> و هم <b>غیراشباع</b> دارد؛ نه کاملاً جامد است نه کاملاً مایع</li>
+          <li>کاربرد: <b>دورکننده حشرات</b></li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Aesculo</span></div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن دانه کتان <span class="en">(Linseed oil)</span></h4><div class="lat">Linum usitatissimum</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>غنی از <b>آلفا-لینولنیک اسید (ALA)</b> (۳۰–۶۰٪) که جزو اسیدهای چرب <b>ضروری</b> است</li>
+          <li>اولئیک ۳۹٪، لینولئیک ۱۵٪، پالمیتیک ۷٪، استئاریک ۴٪</li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Omelina</span><span class="chip">Linnaoil</span></div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن گل مغربی <span class="en">(Evening primrose oil)</span></h4><div class="lat">Oenothera spp. (O. biennis, …)</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>لینولئیک (۶۵–۸۰٪) و <b>گاما-لینولنیک اسید (GLA)</b> (۷–۱۴٪)؛ GLA = ‏18:3 (6c,9c,12c)</li>
+          <li>GLA در <b>گل گاوزبان</b> (<span class="lat">Borago officinalis</span>) و <b>تمشک سیاه</b> (<span class="lat">Ribes nigrum</span>) و <b>تمشک سرخ</b> (<span class="lat">R. rubrum</span>) هم هست</li>
+          <li>کاربرد: <b>ضدالتهاب</b> و درمان <b>اگزما</b></li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Eve</span><span class="chip">Linola Gamma</span><span class="chip">EPO</span></div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن کلزا <span class="en">(Rapeseed oil)</span></h4><div class="lat">Brassica napus var. oleifera</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>غنی از <b>اروسیک</b> (22:1، ‏۳۰–۶۰٪) و گادولئیک (20:1)؛ اسیدهای چرب <b>زنجیره بلند</b> و <b>تک‌پیوند دوگانه</b></li>
+          <li>مقاومت حرارتی بالا</li>
+          <li>کاربرد: اختلالات پوستی</li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Fissan-Pate</span></div>
+      </div>
+    </article>
+
+    <article class="oil exception">
+      <div class="oil-head"><h4>روغن پنبه‌دانه <span class="en">(Cottonseed oil)</span><span class="flag">ساختار ویژه</span></h4><div class="lat">Gossypium hirsutum</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>لینولئیک (۳۳–۵۸٪)، پالمیتیک (۱۷–۲۹٪)، اولئیک (۱۳–۴۴٪)</li>
+          <li>شاخص: <b>استرکولیک اسید</b> — اسید چرب با <b>حلقه سه‌ضلعی (سیکلوپروپن)</b></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>کره کاکائو <span class="en">(Theobroma oil)</span></h4><div class="lat">Theobroma cacao</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>اولئیک ۳۵٪، استئاریک ۳۵٪، پالمیتیک ۲۶٪</li>
+          <li>حالت <b>نیمه‌جامد</b> دارد</li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Lapiz Gras</span> (مکمل غذایی)</div>
+      </div>
+    </article>
+
+    <article class="oil">
+      <div class="oil-head"><h4>روغن آفتابگردان <span class="en">(Sunflower oil)</span></h4><div class="lat">Helianthus annus</div></div>
+      <div class="oil-body">
+        <ul>
+          <li>حاوی اولئیک و لینولئیک و ترکیبات استروئیدی</li>
+          <li>کاربرد: <b>آرایشی و بهداشتی</b></li>
+        </ul>
+        <div class="prods">فراورده: <span class="chip">Oleoban</span></div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="keybox warn">
+    <span class="klabel">سه استثنای مهم روغن‌ها</span>
+    <ul>
+      <li><b>زیتون:</b> از میوه گرفته می‌شود نه دانه.</li>
+      <li><b>کرچک:</b> مسهل قوی است (نه ملین) و ریسینولئیک اسید دارد.</li>
+      <li><b>پنبه‌دانه:</b> اسید چرب حلقه‌دار سه‌ضلعی (استرکولیک اسید).</li>
+    </ul>
+  </div>
+
+  <a class="backtotop" href="#oils">بازگشت به ابتدای بخش ۱</a>
+</section>
+
+<!-- ================= COMPARE ================= -->
+<section class="part" id="compare">
+  <div class="part-head"><span class="part-tag">مرور سریع</span><h2>جدول مقایسه روغن‌ها</h2></div>
+  <p class="part-sub">برای چک‌کردن سریع: هر روغن، اسید چرب شاخص و نکته اصلی.</p>
+
+  <div class="tablewrap">
+    <table>
+      <caption>روغن‌ها در یک نگاه</caption>
+      <thead><tr><th>روغن</th><th>منشأ</th><th>اسید چرب شاخص</th><th>نکته / کاربرد</th></tr></thead>
+      <tbody>
+        <tr><td>سویا</td><td><span class="lat">Glycine max</span></td><td>لینولئیک، اولئیک</td><td>استروئید، مکمل تغذیه‌ای، پوست</td></tr>
+        <tr><td>کنجد</td><td><span class="lat">Sesamum indicum</span></td><td>—</td><td>آزمون بودوئن، پایدار، تقلب، مرطوب‌کننده بینی/دهان</td></tr>
+        <tr><td>ذرت</td><td><span class="lat">Zea mays</span></td><td>لینولئیک، اولئیک</td><td>استروئید، خوراکی</td></tr>
+        <tr><td>زیتون</td><td><span class="lat">Olea europaea</span></td><td>اولئیک</td><td>از میوه؛ بدی میوه ← ارزش اسیدی بالا</td></tr>
+        <tr><td>کرچک</td><td><span class="lat">Ricinus communis</span></td><td>ریسینولئیک</td><td>مسهل قوی</td></tr>
+        <tr><td>نارگیل</td><td><span class="lat">Cocos nucifera</span></td><td>لوریک، میریستیک</td><td>دورکننده حشرات</td></tr>
+        <tr><td>دانه کتان</td><td><span class="lat">Linum usitatissimum</span></td><td>آلفا-لینولنیک (ضروری)</td><td>Omelina، Linnaoil</td></tr>
+        <tr><td>گل مغربی</td><td><span class="lat">Oenothera spp.</span></td><td>گاما-لینولنیک (GLA)</td><td>ضدالتهاب، اگزما</td></tr>
+        <tr><td>کلزا</td><td><span class="lat">Brassica napus</span></td><td>اروسیک، گادولئیک</td><td>زنجیره بلند، مقاوم به حرارت</td></tr>
+        <tr><td>پنبه‌دانه</td><td><span class="lat">Gossypium hirsutum</span></td><td>لینولئیک، استرکولیک</td><td>حلقه سه‌ضلعی</td></tr>
+        <tr><td>کره کاکائو</td><td><span class="lat">Theobroma cacao</span></td><td>اولئیک، استئاریک، پالمیتیک</td><td>نیمه‌جامد</td></tr>
+        <tr><td>آفتابگردان</td><td><span class="lat">Helianthus annuus</span></td><td>اولئیک، لینولئیک</td><td>آرایشی و بهداشتی (Oleoban)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="backtotop" href="#compare">بازگشت به ابتدای جدول</a>
+</section>
+
+<!-- ================= WAXES ================= -->
+<section class="part" id="waxes">
+  <div class="part-head"><span class="part-tag">بخش ۲</span><h2>واکس‌ها</h2></div>
+  <p class="part-sub">واکس‌ها هم مثل تری‌اسیل‌گلیسرول‌ها از <b>الکل + اسید چرب</b> (استر) ساخته می‌شوند؛ اما تفاوت‌شان در نوع الکل است.</p>
+
+  <div class="two-col" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px;">
+    <div class="keybox" style="margin:0;">
+      <span class="klabel">شباهت با تری‌اسیل‌گلیسرول</span>
+      حاصل ترکیب <b>الکل</b> با <b>اسید چرب</b> (پیوند استری).
+    </div>
+    <div class="keybox warn" style="margin:0;">
+      <span class="klabel">تفاوت</span>
+      در واکس‌ها، الکل <b>طول زنجیره بالایی</b> دارد (به‌جای گلیسرول).
+    </div>
+  </div>
+
+  <div class="flow">
+    <div class="flow-step">اسید چرب</div><div class="flow-arrow">+</div>
+    <div class="flow-step">الکل با زنجیره بلند</div><div class="flow-arrow">←</div>
+    <div class="flow-step">استر = واکس</div>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <caption>منابع واکس</caption>
+      <thead><tr><th>واکس</th><th>منبع</th><th>ترکیب شاخص</th></tr></thead>
+      <tbody>
+        <tr><td><span class="en">Beeswax</span> (موم زنبور عسل)</td><td><span class="lat">Apis mellifica</span></td><td>میریسیل پالمیتات (<span class="en">Palmitate myricyl</span>)</td></tr>
+        <tr><td><span class="en">Carnauba wax</span></td><td><span class="lat">Copernicia cerifera</span> (نخل)</td><td>میریسیل سروتات (<span class="en">Myricyl cerotate</span>): اسید چرب (CH₂)₂₄ + الکل زنجیره بلند (CH₂)₂₉CH₃</td></tr>
+        <tr><td><span class="en">Spermaceti</span></td><td>منبع حیوانی</td><td>از منابع واکس (در جزوه فقط نام برده شده)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="backtotop" href="#waxes">بازگشت به ابتدای بخش ۲</a>
+</section>
+
+<!-- ================= DRUGS ================= -->
+<section class="part" id="drugs">
+  <div class="part-head"><span class="part-tag">بخش ۳</span><h2>داروها با منشأ لیپیدی</h2></div>
+  <p class="part-sub">سه گروه: امگا-۳، اسیدهای چرب گیاهی (موضعی/خوراکی) و مشتقات ایکوزانوئیدی (پروستاگلاندین‌ها).</p>
+
+  <h3>۱) امگا-۳</h3>
+  <p><span class="chip">Omacor</span><span class="chip">Vascepa</span> (ایکوزاپنت اتیل)<span class="chip">Lovaza</span></p>
+
+  <h3>۲) اسیدهای چرب گیاهی (موضعی و خوراکی)</h3>
+  <ul>
+    <li><b>گاما-لینولنیک اسید</b> (گل مغربی و گل گاوزبان): ضدالتهاب و درمان <b>اگزما</b></li>
+    <li><b>روغن کرچک:</b> مسهل</li>
+  </ul>
+
+  <h3>۳) مشتقات ایکوزانوئیدها (پروستاگلاندین‌ها)</h3>
+  <div class="tablewrap">
+    <table>
+      <caption>پروستاگلاندین‌های دارویی</caption>
+      <thead><tr><th>دارو</th><th>نوع PG</th><th>کاربرد</th></tr></thead>
+      <tbody>
+        <tr><td>میزوپروستول <span class="en">(Misoprostol)</span></td><td><b class="en">PGE1</b></td><td>القای زایمان، درمان زخم معده</td></tr>
+        <tr><td>آلپروستادیل <span class="en">(Alprostadil)</span></td><td><b class="en">PGE1</b></td><td>اتساع عروق در بیماری‌های انسدادی عروق محیطی، اختلالات نعوظ</td></tr>
+        <tr><td>لاتانوپروست، بیماتوپروست، تراووپروست</td><td><b class="en">PGF</b></td><td>درمان گلوکوم و کاهش فشار داخل چشم</td></tr>
+        <tr><td>ایلوپروست و اپوپروستنول <span class="en">(Epoprostenol)</span></td><td><b class="en">PGI2</b></td><td>درمان هایپرتانسیون ریوی</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="keybox">
+    <span class="klabel">فوت کوزه‌گری حفظ کردن</span>
+    <b>PGE1</b> ← شکم/رگ/نعوظ (میزوپروستول، آلپروستادیل) — <b>PGF</b> ← چشم (پروست‌های گلوکوم) — <b>PGI2</b> ← ریه (فشار خون ریوی).
+  </div>
+
+  <a class="backtotop" href="#drugs">بازگشت به ابتدای بخش ۳</a>
+</section>
+
+<!-- ================= EXAM ================= -->
+<section class="part" id="exam">
+  <div class="part-head"><span class="part-tag">جمع‌بندی</span><h2>نکات پرتکرار امتحانی</h2></div>
+
+  <div class="exam">
+    <h3>اگر وقت کم داری، اینا رو حتماً بخون</h3>
+    <ul>
+      <li><b>کنجد:</b> آزمون بودوئن — پایداری بالا (ترکیب فنولی) — ارزان ← تقلب در روغن‌های دیگر.</li>
+      <li><b>زیتون:</b> از <b>میوه</b>؛ میوه بی‌کیفیت ← افزایش ارزش اسیدی.</li>
+      <li><b>کرچک:</b> <b>مسهل قوی</b> (استثنا)، ریسینولئیک اسید ← لاگزاریسین، Laxopol، Gelax.</li>
+      <li><b>کتان:</b> ALA (اسید چرب ضروری). <b>گل مغربی:</b> GLA (ضدالتهاب و اگزما؛ همچنین گل گاوزبان و تمشک سیاه).</li>
+      <li><b>کلزا:</b> اروسیک (زنجیره بلند، تک‌پیوند دوگانه، مقاوم به حرارت). <b>پنبه‌دانه:</b> حلقه سه‌ضلعی (استرکولیک).</li>
+      <li><b>سویا و ذرت و آفتابگردان:</b> دارای ترکیبات استروئیدی؛ سویا ← مکمل تغذیه‌ای/پوست.</li>
+      <li><b>نارگیل:</b> لوریک، نیمه‌جامد، دورکننده حشرات. <b>کره کاکائو:</b> نیمه‌جامد.</li>
+      <li><b>واکس = الکل زنجیره بلند + اسید چرب</b> (برخلاف TAG که الکل آن گلیسرول است): زنبور عسل، کارنوبا، اسپرماستی.</li>
+      <li><b>PGE1:</b> میزوپروستول و آلپروستادیل — <b>PGF:</b> داروهای گلوکوم — <b>PGI2:</b> هایپرتانسیون ریوی.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="note">خلاصه جلسه ۴ فارماکوگنوزی ۱ (Lipids 2) — برای مرور سریع پیش از آزمون</div>
+  <div class="by">By A.H.Ebrahimnaz</div>
+</footer>
+
+</body>
+</html>
